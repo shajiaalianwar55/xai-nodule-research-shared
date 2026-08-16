@@ -1,0 +1,47 @@
+experiment:
+  name: resnet18_baseline
+  seed: 42
+dataset:
+  train_manifest: data_manifests/train_manifest.csv
+  val_manifest: data_manifests/val_manifest.csv
+  test_manifest: data_manifests/test_manifest.csv
+  image_size: 224
+  num_classes: 2
+  class_mapping:
+    negative: 0
+    positive: 1
+preprocessing:
+  grayscale_to_rgb: true
+  normalization:
+    mean:
+    - 0.485
+    - 0.456
+    - 0.406
+    std:
+    - 0.229
+    - 0.224
+    - 0.225
+  augmentation: none
+model:
+  architecture: resnet18
+  pretrained: true
+  output_classes: 2
+training:
+  batch_size: 16
+  epochs: 15
+  loss: cross_entropy
+  class_weights: none
+  optimizer: adamw
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  scheduler:
+    type: reduce_lr_on_plateau
+    mode: max
+    factor: 0.5
+    patience: 2
+checkpoint:
+  selection_metric: val_auroc
+  mode: max
+hardware:
+  device: cuda
+  gpu: Tesla T4

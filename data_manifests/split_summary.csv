@@ -1,0 +1,4 @@
+split,patients,images,positive_images,negative_images,localization_eligible_positive_images
+train,612,3582,1770,1812,1764
+validation,131,888,443,445,443
+test,132,780,412,368,410

@@ -1,0 +1,889 @@
+image_id,patient_id,image_path,label,class_name,mask_available,mask_valid,mask_id,mask_matrix_size,image_check,classification_eligible,localization_eligible,localization_status,split
+LIDC-IDRI-0010-0.png,LIDC-IDRI-0010,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0010-0.png,1,positive,True,True,LIDC-IDRI-0010-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0010-1.png,LIDC-IDRI-0010,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0010-1.png,1,positive,True,True,LIDC-IDRI-0010-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0010-2.png,LIDC-IDRI-0010,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0010-2.png,1,positive,True,True,LIDC-IDRI-0010-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0025-0.png,LIDC-IDRI-0025,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0025-0.png,1,positive,True,True,LIDC-IDRI-0025-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0040-0.png,LIDC-IDRI-0040,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0040-0.png,1,positive,True,True,LIDC-IDRI-0040-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0040-1.png,LIDC-IDRI-0040,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0040-1.png,1,positive,True,True,LIDC-IDRI-0040-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0040-2.png,LIDC-IDRI-0040,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0040-2.png,1,positive,True,True,LIDC-IDRI-0040-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0040-3.png,LIDC-IDRI-0040,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0040-3.png,1,positive,True,True,LIDC-IDRI-0040-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0046-0.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0046-0.png,1,positive,True,True,LIDC-IDRI-0046-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0046-1.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0046-1.png,1,positive,True,True,LIDC-IDRI-0046-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0046-2.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0046-2.png,1,positive,True,True,LIDC-IDRI-0046-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0046-3.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0046-3.png,1,positive,True,True,LIDC-IDRI-0046-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0046-4.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0046-4.png,1,positive,True,True,LIDC-IDRI-0046-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0046-5.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0046-5.png,1,positive,True,True,LIDC-IDRI-0046-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0046-6.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0046-6.png,1,positive,True,True,LIDC-IDRI-0046-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-0.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-0.png,1,positive,True,True,LIDC-IDRI-0049-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-1.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-1.png,1,positive,True,True,LIDC-IDRI-0049-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-10.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-10.png,1,positive,True,True,LIDC-IDRI-0049-10.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-11.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-11.png,1,positive,True,True,LIDC-IDRI-0049-11.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-12.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-12.png,1,positive,True,True,LIDC-IDRI-0049-12.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-13.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-13.png,1,positive,True,True,LIDC-IDRI-0049-13.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-14.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-14.png,1,positive,True,True,LIDC-IDRI-0049-14.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-2.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-2.png,1,positive,True,True,LIDC-IDRI-0049-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-3.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-3.png,1,positive,True,True,LIDC-IDRI-0049-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-4.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-4.png,1,positive,True,True,LIDC-IDRI-0049-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-5.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-5.png,1,positive,True,True,LIDC-IDRI-0049-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-6.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-6.png,1,positive,True,True,LIDC-IDRI-0049-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-7.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-7.png,1,positive,True,True,LIDC-IDRI-0049-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-8.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-8.png,1,positive,True,True,LIDC-IDRI-0049-8.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0049-9.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0049-9.png,1,positive,True,True,LIDC-IDRI-0049-9.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0050-0.png,LIDC-IDRI-0050,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0050-0.png,1,positive,True,True,LIDC-IDRI-0050-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0051-0.png,LIDC-IDRI-0051,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0051-0.png,1,positive,True,True,LIDC-IDRI-0051-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0051-1.png,LIDC-IDRI-0051,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0051-1.png,1,positive,True,True,LIDC-IDRI-0051-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0051-2.png,LIDC-IDRI-0051,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0051-2.png,1,positive,True,True,LIDC-IDRI-0051-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0059-0.png,LIDC-IDRI-0059,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0059-0.png,1,positive,True,True,LIDC-IDRI-0059-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0064-0.png,LIDC-IDRI-0064,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0064-0.png,1,positive,True,True,LIDC-IDRI-0064-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0064-1.png,LIDC-IDRI-0064,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0064-1.png,1,positive,True,True,LIDC-IDRI-0064-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0065-0.png,LIDC-IDRI-0065,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0065-0.png,1,positive,True,True,LIDC-IDRI-0065-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0075-0.png,LIDC-IDRI-0075,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0075-0.png,1,positive,True,True,LIDC-IDRI-0075-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0075-1.png,LIDC-IDRI-0075,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0075-1.png,1,positive,True,True,LIDC-IDRI-0075-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0075-2.png,LIDC-IDRI-0075,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0075-2.png,1,positive,True,True,LIDC-IDRI-0075-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0075-3.png,LIDC-IDRI-0075,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0075-3.png,1,positive,True,True,LIDC-IDRI-0075-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0089-0.png,LIDC-IDRI-0089,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0089-0.png,1,positive,True,True,LIDC-IDRI-0089-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0090-0.png,LIDC-IDRI-0090,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0090-0.png,1,positive,True,True,LIDC-IDRI-0090-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0126-0.png,LIDC-IDRI-0126,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0126-0.png,1,positive,True,True,LIDC-IDRI-0126-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0126-1.png,LIDC-IDRI-0126,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0126-1.png,1,positive,True,True,LIDC-IDRI-0126-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0137-0.png,LIDC-IDRI-0137,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0137-0.png,1,positive,True,True,LIDC-IDRI-0137-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0137-1.png,LIDC-IDRI-0137,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0137-1.png,1,positive,True,True,LIDC-IDRI-0137-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0137-2.png,LIDC-IDRI-0137,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0137-2.png,1,positive,True,True,LIDC-IDRI-0137-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0140-0.png,LIDC-IDRI-0140,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0140-0.png,1,positive,True,True,LIDC-IDRI-0140-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0144-0.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0144-0.png,1,positive,True,True,LIDC-IDRI-0144-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0144-1.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0144-1.png,1,positive,True,True,LIDC-IDRI-0144-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0144-2.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0144-2.png,1,positive,True,True,LIDC-IDRI-0144-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0144-3.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0144-3.png,1,positive,True,True,LIDC-IDRI-0144-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0144-4.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0144-4.png,1,positive,True,True,LIDC-IDRI-0144-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0146-0.png,LIDC-IDRI-0146,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0146-0.png,1,positive,True,True,LIDC-IDRI-0146-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0157-0.png,LIDC-IDRI-0157,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0157-0.png,1,positive,True,True,LIDC-IDRI-0157-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0163-0.png,LIDC-IDRI-0163,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0163-0.png,1,positive,True,True,LIDC-IDRI-0163-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0164-0.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0164-0.png,1,positive,True,True,LIDC-IDRI-0164-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0164-1.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0164-1.png,1,positive,True,True,LIDC-IDRI-0164-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0164-10.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0164-10.png,1,positive,True,True,LIDC-IDRI-0164-10.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0164-2.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0164-2.png,1,positive,True,True,LIDC-IDRI-0164-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0164-3.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0164-3.png,1,positive,True,True,LIDC-IDRI-0164-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0164-4.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0164-4.png,1,positive,True,True,LIDC-IDRI-0164-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0164-5.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0164-5.png,1,positive,True,True,LIDC-IDRI-0164-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0164-6.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0164-6.png,1,positive,True,True,LIDC-IDRI-0164-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0164-7.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0164-7.png,1,positive,True,True,LIDC-IDRI-0164-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0164-8.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0164-8.png,1,positive,True,True,LIDC-IDRI-0164-8.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0164-9.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0164-9.png,1,positive,True,True,LIDC-IDRI-0164-9.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0173-0.png,LIDC-IDRI-0173,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0173-0.png,1,positive,True,True,LIDC-IDRI-0173-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0181-0.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0181-0.png,1,positive,True,True,LIDC-IDRI-0181-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0181-1.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0181-1.png,1,positive,True,True,LIDC-IDRI-0181-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0181-2.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0181-2.png,1,positive,True,True,LIDC-IDRI-0181-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0181-3.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0181-3.png,1,positive,True,True,LIDC-IDRI-0181-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0181-4.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0181-4.png,1,positive,True,True,LIDC-IDRI-0181-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0181-5.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0181-5.png,1,positive,True,True,LIDC-IDRI-0181-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0181-6.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0181-6.png,1,positive,True,True,LIDC-IDRI-0181-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0181-7.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0181-7.png,1,positive,True,True,LIDC-IDRI-0181-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0188-0.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0188-0.png,1,positive,True,True,LIDC-IDRI-0188-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0188-1.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0188-1.png,1,positive,True,True,LIDC-IDRI-0188-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0188-2.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0188-2.png,1,positive,True,True,LIDC-IDRI-0188-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0188-3.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0188-3.png,1,positive,True,True,LIDC-IDRI-0188-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0188-4.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0188-4.png,1,positive,True,True,LIDC-IDRI-0188-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0188-5.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0188-5.png,1,positive,True,True,LIDC-IDRI-0188-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0188-6.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0188-6.png,1,positive,True,True,LIDC-IDRI-0188-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0188-7.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0188-7.png,1,positive,True,True,LIDC-IDRI-0188-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0188-8.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0188-8.png,1,positive,True,True,LIDC-IDRI-0188-8.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0188-9.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0188-9.png,1,positive,True,True,LIDC-IDRI-0188-9.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0199-0.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0199-0.png,1,positive,True,True,LIDC-IDRI-0199-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0199-1.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0199-1.png,1,positive,True,True,LIDC-IDRI-0199-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0199-2.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0199-2.png,1,positive,True,True,LIDC-IDRI-0199-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0199-3.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0199-3.png,1,positive,True,True,LIDC-IDRI-0199-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0200-0.png,LIDC-IDRI-0200,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0200-0.png,1,positive,True,True,LIDC-IDRI-0200-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0200-1.png,LIDC-IDRI-0200,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0200-1.png,1,positive,True,True,LIDC-IDRI-0200-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0201-0.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0201-0.png,1,positive,True,True,LIDC-IDRI-0201-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0201-1.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0201-1.png,1,positive,True,True,LIDC-IDRI-0201-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0201-2.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0201-2.png,1,positive,True,True,LIDC-IDRI-0201-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0201-3.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0201-3.png,1,positive,True,True,LIDC-IDRI-0201-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0201-4.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0201-4.png,1,positive,True,True,LIDC-IDRI-0201-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0201-5.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0201-5.png,1,positive,True,True,LIDC-IDRI-0201-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0201-6.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0201-6.png,1,positive,True,True,LIDC-IDRI-0201-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0201-7.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0201-7.png,1,positive,True,True,LIDC-IDRI-0201-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0206-0.png,LIDC-IDRI-0206,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0206-0.png,1,positive,True,True,LIDC-IDRI-0206-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0206-1.png,LIDC-IDRI-0206,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0206-1.png,1,positive,True,True,LIDC-IDRI-0206-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0206-2.png,LIDC-IDRI-0206,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0206-2.png,1,positive,True,True,LIDC-IDRI-0206-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0206-3.png,LIDC-IDRI-0206,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0206-3.png,1,positive,True,True,LIDC-IDRI-0206-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0217-0.png,LIDC-IDRI-0217,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0217-0.png,1,positive,True,True,LIDC-IDRI-0217-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0217-1.png,LIDC-IDRI-0217,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0217-1.png,1,positive,True,True,LIDC-IDRI-0217-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0217-2.png,LIDC-IDRI-0217,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0217-2.png,1,positive,True,True,LIDC-IDRI-0217-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0231-0.png,LIDC-IDRI-0231,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0231-0.png,1,positive,True,True,LIDC-IDRI-0231-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0232-0.png,LIDC-IDRI-0232,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0232-0.png,1,positive,True,True,LIDC-IDRI-0232-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0232-1.png,LIDC-IDRI-0232,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0232-1.png,1,positive,True,True,LIDC-IDRI-0232-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0234-0.png,LIDC-IDRI-0234,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0234-0.png,1,positive,True,True,LIDC-IDRI-0234-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0235-0.png,LIDC-IDRI-0235,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0235-0.png,1,positive,True,True,LIDC-IDRI-0235-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0235-1.png,LIDC-IDRI-0235,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0235-1.png,1,positive,True,True,LIDC-IDRI-0235-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0235-2.png,LIDC-IDRI-0235,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0235-2.png,1,positive,True,True,LIDC-IDRI-0235-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0236-0.png,LIDC-IDRI-0236,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0236-0.png,1,positive,True,True,LIDC-IDRI-0236-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0236-1.png,LIDC-IDRI-0236,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0236-1.png,1,positive,True,True,LIDC-IDRI-0236-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0240-0.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0240-0.png,1,positive,True,True,LIDC-IDRI-0240-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0240-1.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0240-1.png,1,positive,True,True,LIDC-IDRI-0240-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0240-2.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0240-2.png,1,positive,True,True,LIDC-IDRI-0240-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0240-3.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0240-3.png,1,positive,True,True,LIDC-IDRI-0240-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0240-4.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0240-4.png,1,positive,True,True,LIDC-IDRI-0240-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0250-0.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0250-0.png,1,positive,True,True,LIDC-IDRI-0250-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0250-1.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0250-1.png,1,positive,True,True,LIDC-IDRI-0250-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0250-2.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0250-2.png,1,positive,True,True,LIDC-IDRI-0250-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0252-0.png,LIDC-IDRI-0252,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0252-0.png,1,positive,True,True,LIDC-IDRI-0252-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0267-0.png,LIDC-IDRI-0267,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0267-0.png,1,positive,True,True,LIDC-IDRI-0267-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0267-1.png,LIDC-IDRI-0267,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0267-1.png,1,positive,True,True,LIDC-IDRI-0267-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0273-0.png,LIDC-IDRI-0273,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0273-0.png,1,positive,True,True,LIDC-IDRI-0273-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0273-1.png,LIDC-IDRI-0273,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0273-1.png,1,positive,True,True,LIDC-IDRI-0273-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0281-0.png,LIDC-IDRI-0281,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0281-0.png,1,positive,True,True,LIDC-IDRI-0281-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0283-0.png,LIDC-IDRI-0283,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0283-0.png,1,positive,True,True,LIDC-IDRI-0283-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0287-0.png,LIDC-IDRI-0287,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0287-0.png,1,positive,True,True,LIDC-IDRI-0287-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0288-0.png,LIDC-IDRI-0288,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0288-0.png,1,positive,True,True,LIDC-IDRI-0288-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0288-1.png,LIDC-IDRI-0288,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0288-1.png,1,positive,True,True,LIDC-IDRI-0288-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0292-0.png,LIDC-IDRI-0292,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0292-0.png,1,positive,True,True,LIDC-IDRI-0292-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0344-0.png,LIDC-IDRI-0344,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0344-0.png,1,positive,True,True,LIDC-IDRI-0344-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0344-1.png,LIDC-IDRI-0344,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0344-1.png,1,positive,True,True,LIDC-IDRI-0344-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0344-2.png,LIDC-IDRI-0344,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0344-2.png,1,positive,True,True,LIDC-IDRI-0344-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0344-3.png,LIDC-IDRI-0344,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0344-3.png,1,positive,True,True,LIDC-IDRI-0344-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0347-0.png,LIDC-IDRI-0347,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0347-0.png,1,positive,True,True,LIDC-IDRI-0347-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0347-1.png,LIDC-IDRI-0347,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0347-1.png,1,positive,True,True,LIDC-IDRI-0347-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0347-2.png,LIDC-IDRI-0347,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0347-2.png,1,positive,True,True,LIDC-IDRI-0347-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0347-3.png,LIDC-IDRI-0347,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0347-3.png,1,positive,True,True,LIDC-IDRI-0347-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0368-0.png,LIDC-IDRI-0368,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0368-0.png,1,positive,True,True,LIDC-IDRI-0368-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0368-1.png,LIDC-IDRI-0368,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0368-1.png,1,positive,True,True,LIDC-IDRI-0368-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0368-2.png,LIDC-IDRI-0368,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0368-2.png,1,positive,True,True,LIDC-IDRI-0368-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0368-3.png,LIDC-IDRI-0368,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0368-3.png,1,positive,True,True,LIDC-IDRI-0368-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0368-4.png,LIDC-IDRI-0368,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0368-4.png,1,positive,True,True,LIDC-IDRI-0368-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0368-5.png,LIDC-IDRI-0368,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0368-5.png,1,positive,True,True,LIDC-IDRI-0368-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0370-0.png,LIDC-IDRI-0370,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0370-0.png,1,positive,True,True,LIDC-IDRI-0370-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0370-1.png,LIDC-IDRI-0370,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0370-1.png,1,positive,True,True,LIDC-IDRI-0370-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0371-0.png,LIDC-IDRI-0371,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0371-0.png,1,positive,True,True,LIDC-IDRI-0371-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0377-0.png,LIDC-IDRI-0377,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0377-0.png,1,positive,True,True,LIDC-IDRI-0377-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0377-1.png,LIDC-IDRI-0377,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0377-1.png,1,positive,True,True,LIDC-IDRI-0377-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0377-2.png,LIDC-IDRI-0377,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0377-2.png,1,positive,True,True,LIDC-IDRI-0377-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0385-0.png,LIDC-IDRI-0385,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0385-0.png,1,positive,True,True,LIDC-IDRI-0385-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0385-1.png,LIDC-IDRI-0385,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0385-1.png,1,positive,True,True,LIDC-IDRI-0385-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0400-0.png,LIDC-IDRI-0400,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0400-0.png,1,positive,True,True,LIDC-IDRI-0400-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0400-1.png,LIDC-IDRI-0400,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0400-1.png,1,positive,True,True,LIDC-IDRI-0400-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0400-2.png,LIDC-IDRI-0400,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0400-2.png,1,positive,True,True,LIDC-IDRI-0400-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0400-3.png,LIDC-IDRI-0400,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0400-3.png,1,positive,True,True,LIDC-IDRI-0400-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0407-0.png,LIDC-IDRI-0407,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0407-0.png,1,positive,True,True,LIDC-IDRI-0407-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0407-1.png,LIDC-IDRI-0407,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0407-1.png,1,positive,True,True,LIDC-IDRI-0407-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0407-2.png,LIDC-IDRI-0407,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0407-2.png,1,positive,True,True,LIDC-IDRI-0407-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0407-3.png,LIDC-IDRI-0407,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0407-3.png,1,positive,True,True,LIDC-IDRI-0407-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0413-0.png,LIDC-IDRI-0413,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0413-0.png,1,positive,True,True,LIDC-IDRI-0413-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0413-1.png,LIDC-IDRI-0413,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0413-1.png,1,positive,True,True,LIDC-IDRI-0413-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0413-2.png,LIDC-IDRI-0413,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0413-2.png,1,positive,True,True,LIDC-IDRI-0413-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0416-0.png,LIDC-IDRI-0416,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0416-0.png,1,positive,True,True,LIDC-IDRI-0416-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0416-1.png,LIDC-IDRI-0416,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0416-1.png,1,positive,True,True,LIDC-IDRI-0416-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0420-0.png,LIDC-IDRI-0420,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0420-0.png,1,positive,True,True,LIDC-IDRI-0420-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0420-1.png,LIDC-IDRI-0420,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0420-1.png,1,positive,True,True,LIDC-IDRI-0420-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0432-0.png,LIDC-IDRI-0432,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0432-0.png,1,positive,True,True,LIDC-IDRI-0432-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0433-0.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0433-0.png,1,positive,True,True,LIDC-IDRI-0433-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0433-1.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0433-1.png,1,positive,True,True,LIDC-IDRI-0433-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0433-2.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0433-2.png,1,positive,True,True,LIDC-IDRI-0433-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0433-3.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0433-3.png,1,positive,True,True,LIDC-IDRI-0433-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0433-4.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0433-4.png,1,positive,True,True,LIDC-IDRI-0433-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0435-0.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0435-0.png,1,positive,True,True,LIDC-IDRI-0435-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0435-1.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0435-1.png,1,positive,True,True,LIDC-IDRI-0435-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0435-2.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0435-2.png,1,positive,True,True,LIDC-IDRI-0435-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0435-3.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0435-3.png,1,positive,True,True,LIDC-IDRI-0435-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0435-4.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0435-4.png,1,positive,True,True,LIDC-IDRI-0435-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0435-5.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0435-5.png,1,positive,True,True,LIDC-IDRI-0435-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0435-6.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0435-6.png,1,positive,True,True,LIDC-IDRI-0435-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0438-0.png,LIDC-IDRI-0438,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0438-0.png,1,positive,True,True,LIDC-IDRI-0438-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0443-0.png,LIDC-IDRI-0443,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0443-0.png,1,positive,True,True,LIDC-IDRI-0443-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0443-1.png,LIDC-IDRI-0443,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0443-1.png,1,positive,True,True,LIDC-IDRI-0443-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0461-0.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0461-0.png,1,positive,True,True,LIDC-IDRI-0461-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0461-1.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0461-1.png,1,positive,True,True,LIDC-IDRI-0461-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0461-2.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0461-2.png,1,positive,True,True,LIDC-IDRI-0461-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0461-3.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0461-3.png,1,positive,True,True,LIDC-IDRI-0461-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0461-4.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0461-4.png,1,positive,True,True,LIDC-IDRI-0461-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0461-5.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0461-5.png,1,positive,True,True,LIDC-IDRI-0461-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0469-0.png,LIDC-IDRI-0469,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0469-0.png,1,positive,True,True,LIDC-IDRI-0469-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0469-1.png,LIDC-IDRI-0469,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0469-1.png,1,positive,True,True,LIDC-IDRI-0469-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0469-2.png,LIDC-IDRI-0469,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0469-2.png,1,positive,True,True,LIDC-IDRI-0469-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0469-3.png,LIDC-IDRI-0469,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0469-3.png,1,positive,True,True,LIDC-IDRI-0469-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0469-4.png,LIDC-IDRI-0469,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0469-4.png,1,positive,True,True,LIDC-IDRI-0469-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0476-0.png,LIDC-IDRI-0476,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0476-0.png,1,positive,True,True,LIDC-IDRI-0476-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0476-1.png,LIDC-IDRI-0476,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0476-1.png,1,positive,True,True,LIDC-IDRI-0476-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0476-2.png,LIDC-IDRI-0476,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0476-2.png,1,positive,True,True,LIDC-IDRI-0476-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0476-3.png,LIDC-IDRI-0476,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0476-3.png,1,positive,True,True,LIDC-IDRI-0476-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0476-4.png,LIDC-IDRI-0476,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0476-4.png,1,positive,True,True,LIDC-IDRI-0476-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0476-5.png,LIDC-IDRI-0476,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0476-5.png,1,positive,True,True,LIDC-IDRI-0476-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0477-0.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0477-0.png,1,positive,True,True,LIDC-IDRI-0477-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0477-1.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0477-1.png,1,positive,True,True,LIDC-IDRI-0477-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0477-2.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0477-2.png,1,positive,True,True,LIDC-IDRI-0477-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0477-3.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0477-3.png,1,positive,True,True,LIDC-IDRI-0477-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0477-4.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0477-4.png,1,positive,True,True,LIDC-IDRI-0477-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0485-0.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0485-0.png,1,positive,True,True,LIDC-IDRI-0485-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0485-1.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0485-1.png,1,positive,True,True,LIDC-IDRI-0485-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0485-2.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0485-2.png,1,positive,True,True,LIDC-IDRI-0485-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0485-3.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0485-3.png,1,positive,True,True,LIDC-IDRI-0485-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0485-4.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0485-4.png,1,positive,True,True,LIDC-IDRI-0485-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0486-0.png,LIDC-IDRI-0486,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0486-0.png,1,positive,True,True,LIDC-IDRI-0486-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0486-1.png,LIDC-IDRI-0486,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0486-1.png,1,positive,True,True,LIDC-IDRI-0486-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0490-0.png,LIDC-IDRI-0490,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0490-0.png,1,positive,True,True,LIDC-IDRI-0490-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0490-1.png,LIDC-IDRI-0490,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0490-1.png,1,positive,True,True,LIDC-IDRI-0490-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0495-0.png,LIDC-IDRI-0495,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0495-0.png,1,positive,True,True,LIDC-IDRI-0495-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0526-0.png,LIDC-IDRI-0526,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0526-0.png,1,positive,True,True,LIDC-IDRI-0526-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0526-1.png,LIDC-IDRI-0526,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0526-1.png,1,positive,True,True,LIDC-IDRI-0526-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0526-2.png,LIDC-IDRI-0526,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0526-2.png,1,positive,True,True,LIDC-IDRI-0526-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0526-3.png,LIDC-IDRI-0526,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0526-3.png,1,positive,True,True,LIDC-IDRI-0526-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0526-4.png,LIDC-IDRI-0526,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0526-4.png,1,positive,True,True,LIDC-IDRI-0526-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0526-5.png,LIDC-IDRI-0526,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0526-5.png,1,positive,True,True,LIDC-IDRI-0526-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0545-0.png,LIDC-IDRI-0545,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0545-0.png,1,positive,True,True,LIDC-IDRI-0545-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0545-1.png,LIDC-IDRI-0545,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0545-1.png,1,positive,True,True,LIDC-IDRI-0545-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0557-0.png,LIDC-IDRI-0557,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0557-0.png,1,positive,True,True,LIDC-IDRI-0557-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0557-1.png,LIDC-IDRI-0557,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0557-1.png,1,positive,True,True,LIDC-IDRI-0557-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0563-0.png,LIDC-IDRI-0563,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0563-0.png,1,positive,True,True,LIDC-IDRI-0563-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0563-1.png,LIDC-IDRI-0563,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0563-1.png,1,positive,True,True,LIDC-IDRI-0563-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0563-2.png,LIDC-IDRI-0563,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0563-2.png,1,positive,True,True,LIDC-IDRI-0563-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0578-0.png,LIDC-IDRI-0578,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0578-0.png,1,positive,True,True,LIDC-IDRI-0578-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0582-0.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0582-0.png,1,positive,True,True,LIDC-IDRI-0582-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0582-1.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0582-1.png,1,positive,True,True,LIDC-IDRI-0582-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0582-2.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0582-2.png,1,positive,True,True,LIDC-IDRI-0582-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0582-3.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0582-3.png,1,positive,True,True,LIDC-IDRI-0582-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0582-4.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0582-4.png,1,positive,True,True,LIDC-IDRI-0582-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0582-5.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0582-5.png,1,positive,True,True,LIDC-IDRI-0582-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0582-6.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0582-6.png,1,positive,True,True,LIDC-IDRI-0582-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0582-7.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0582-7.png,1,positive,True,True,LIDC-IDRI-0582-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0582-8.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0582-8.png,1,positive,True,True,LIDC-IDRI-0582-8.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0607-0.png,LIDC-IDRI-0607,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0607-0.png,1,positive,True,True,LIDC-IDRI-0607-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0607-1.png,LIDC-IDRI-0607,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0607-1.png,1,positive,True,True,LIDC-IDRI-0607-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0619-0.png,LIDC-IDRI-0619,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0619-0.png,1,positive,True,True,LIDC-IDRI-0619-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0619-1.png,LIDC-IDRI-0619,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0619-1.png,1,positive,True,True,LIDC-IDRI-0619-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0621-0.png,LIDC-IDRI-0621,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0621-0.png,1,positive,True,True,LIDC-IDRI-0621-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0626-0.png,LIDC-IDRI-0626,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0626-0.png,1,positive,True,True,LIDC-IDRI-0626-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0633-0.png,LIDC-IDRI-0633,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0633-0.png,1,positive,True,True,LIDC-IDRI-0633-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0640-0.png,LIDC-IDRI-0640,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0640-0.png,1,positive,True,True,LIDC-IDRI-0640-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0640-1.png,LIDC-IDRI-0640,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0640-1.png,1,positive,True,True,LIDC-IDRI-0640-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0652-0.png,LIDC-IDRI-0652,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0652-0.png,1,positive,True,True,LIDC-IDRI-0652-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0652-1.png,LIDC-IDRI-0652,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0652-1.png,1,positive,True,True,LIDC-IDRI-0652-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0659-0.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0659-0.png,1,positive,True,True,LIDC-IDRI-0659-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0659-1.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0659-1.png,1,positive,True,True,LIDC-IDRI-0659-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0659-2.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0659-2.png,1,positive,True,True,LIDC-IDRI-0659-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0659-3.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0659-3.png,1,positive,True,True,LIDC-IDRI-0659-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0659-4.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0659-4.png,1,positive,True,True,LIDC-IDRI-0659-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0660-0.png,LIDC-IDRI-0660,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0660-0.png,1,positive,True,True,LIDC-IDRI-0660-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0660-1.png,LIDC-IDRI-0660,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0660-1.png,1,positive,True,True,LIDC-IDRI-0660-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0660-2.png,LIDC-IDRI-0660,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0660-2.png,1,positive,True,True,LIDC-IDRI-0660-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0660-3.png,LIDC-IDRI-0660,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0660-3.png,1,positive,True,True,LIDC-IDRI-0660-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0660-4.png,LIDC-IDRI-0660,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0660-4.png,1,positive,True,True,LIDC-IDRI-0660-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0660-5.png,LIDC-IDRI-0660,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0660-5.png,1,positive,True,True,LIDC-IDRI-0660-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0660-6.png,LIDC-IDRI-0660,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0660-6.png,1,positive,True,True,LIDC-IDRI-0660-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0666-0.png,LIDC-IDRI-0666,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0666-0.png,1,positive,True,True,LIDC-IDRI-0666-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0666-1.png,LIDC-IDRI-0666,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0666-1.png,1,positive,True,True,LIDC-IDRI-0666-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0666-2.png,LIDC-IDRI-0666,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0666-2.png,1,positive,True,True,LIDC-IDRI-0666-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0666-3.png,LIDC-IDRI-0666,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0666-3.png,1,positive,True,True,LIDC-IDRI-0666-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0666-4.png,LIDC-IDRI-0666,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0666-4.png,1,positive,True,True,LIDC-IDRI-0666-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0672-0.png,LIDC-IDRI-0672,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0672-0.png,1,positive,True,True,LIDC-IDRI-0672-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0673-0.png,LIDC-IDRI-0673,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0673-0.png,1,positive,True,True,LIDC-IDRI-0673-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0673-1.png,LIDC-IDRI-0673,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0673-1.png,1,positive,True,True,LIDC-IDRI-0673-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0673-2.png,LIDC-IDRI-0673,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0673-2.png,1,positive,True,True,LIDC-IDRI-0673-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0673-3.png,LIDC-IDRI-0673,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0673-3.png,1,positive,True,True,LIDC-IDRI-0673-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0673-4.png,LIDC-IDRI-0673,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0673-4.png,1,positive,True,True,LIDC-IDRI-0673-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0678-0.png,LIDC-IDRI-0678,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0678-0.png,1,positive,True,True,LIDC-IDRI-0678-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0688-0.png,LIDC-IDRI-0688,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0688-0.png,1,positive,True,True,LIDC-IDRI-0688-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0688-1.png,LIDC-IDRI-0688,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0688-1.png,1,positive,True,True,LIDC-IDRI-0688-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0688-2.png,LIDC-IDRI-0688,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0688-2.png,1,positive,True,True,LIDC-IDRI-0688-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0697-0.png,LIDC-IDRI-0697,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0697-0.png,1,positive,True,True,LIDC-IDRI-0697-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0705-0.png,LIDC-IDRI-0705,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0705-0.png,1,positive,True,True,LIDC-IDRI-0705-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0705-1.png,LIDC-IDRI-0705,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0705-1.png,1,positive,True,True,LIDC-IDRI-0705-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0705-2.png,LIDC-IDRI-0705,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0705-2.png,1,positive,True,True,LIDC-IDRI-0705-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0708-0.png,LIDC-IDRI-0708,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0708-0.png,1,positive,True,True,LIDC-IDRI-0708-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0708-1.png,LIDC-IDRI-0708,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0708-1.png,1,positive,True,True,LIDC-IDRI-0708-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0714-0.png,LIDC-IDRI-0714,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0714-0.png,1,positive,True,True,LIDC-IDRI-0714-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0717-0.png,LIDC-IDRI-0717,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0717-0.png,1,positive,True,True,LIDC-IDRI-0717-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0717-1.png,LIDC-IDRI-0717,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0717-1.png,1,positive,True,True,LIDC-IDRI-0717-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0717-2.png,LIDC-IDRI-0717,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0717-2.png,1,positive,True,True,LIDC-IDRI-0717-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0733-0.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0733-0.png,1,positive,True,True,LIDC-IDRI-0733-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0733-1.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0733-1.png,1,positive,True,True,LIDC-IDRI-0733-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0733-2.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0733-2.png,1,positive,True,True,LIDC-IDRI-0733-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0733-3.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0733-3.png,1,positive,True,True,LIDC-IDRI-0733-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0733-4.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0733-4.png,1,positive,True,True,LIDC-IDRI-0733-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0733-5.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0733-5.png,1,positive,True,True,LIDC-IDRI-0733-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0733-6.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0733-6.png,1,positive,True,True,LIDC-IDRI-0733-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0733-7.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0733-7.png,1,positive,True,True,LIDC-IDRI-0733-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0736-0.png,LIDC-IDRI-0736,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0736-0.png,1,positive,True,True,LIDC-IDRI-0736-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0748-0.png,LIDC-IDRI-0748,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0748-0.png,1,positive,True,True,LIDC-IDRI-0748-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0748-1.png,LIDC-IDRI-0748,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0748-1.png,1,positive,True,True,LIDC-IDRI-0748-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0748-2.png,LIDC-IDRI-0748,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0748-2.png,1,positive,True,True,LIDC-IDRI-0748-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0748-3.png,LIDC-IDRI-0748,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0748-3.png,1,positive,True,True,LIDC-IDRI-0748-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0748-4.png,LIDC-IDRI-0748,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0748-4.png,1,positive,True,True,LIDC-IDRI-0748-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0748-5.png,LIDC-IDRI-0748,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0748-5.png,1,positive,True,True,LIDC-IDRI-0748-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0748-6.png,LIDC-IDRI-0748,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0748-6.png,1,positive,True,True,LIDC-IDRI-0748-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0748-7.png,LIDC-IDRI-0748,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0748-7.png,1,positive,True,True,LIDC-IDRI-0748-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0749-0.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0749-0.png,1,positive,True,True,LIDC-IDRI-0749-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0749-1.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0749-1.png,1,positive,True,True,LIDC-IDRI-0749-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0749-2.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0749-2.png,1,positive,True,True,LIDC-IDRI-0749-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0749-3.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0749-3.png,1,positive,True,True,LIDC-IDRI-0749-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0749-4.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0749-4.png,1,positive,True,True,LIDC-IDRI-0749-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0749-5.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0749-5.png,1,positive,True,True,LIDC-IDRI-0749-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0767-0.png,LIDC-IDRI-0767,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0767-0.png,1,positive,True,True,LIDC-IDRI-0767-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0769-0.png,LIDC-IDRI-0769,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0769-0.png,1,positive,True,True,LIDC-IDRI-0769-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0783-0.png,LIDC-IDRI-0783,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0783-0.png,1,positive,True,True,LIDC-IDRI-0783-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0785-0.png,LIDC-IDRI-0785,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0785-0.png,1,positive,True,True,LIDC-IDRI-0785-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0785-1.png,LIDC-IDRI-0785,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0785-1.png,1,positive,True,True,LIDC-IDRI-0785-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0785-2.png,LIDC-IDRI-0785,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0785-2.png,1,positive,True,True,LIDC-IDRI-0785-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0785-3.png,LIDC-IDRI-0785,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0785-3.png,1,positive,True,True,LIDC-IDRI-0785-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0785-4.png,LIDC-IDRI-0785,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0785-4.png,1,positive,True,True,LIDC-IDRI-0785-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0785-5.png,LIDC-IDRI-0785,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0785-5.png,1,positive,True,True,LIDC-IDRI-0785-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0785-6.png,LIDC-IDRI-0785,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0785-6.png,1,positive,True,True,LIDC-IDRI-0785-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0785-7.png,LIDC-IDRI-0785,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0785-7.png,1,positive,True,True,LIDC-IDRI-0785-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0785-8.png,LIDC-IDRI-0785,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0785-8.png,1,positive,True,True,LIDC-IDRI-0785-8.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0796-0.png,LIDC-IDRI-0796,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0796-0.png,1,positive,True,True,LIDC-IDRI-0796-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0800-0.png,LIDC-IDRI-0800,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0800-0.png,1,positive,True,True,LIDC-IDRI-0800-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0800-1.png,LIDC-IDRI-0800,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0800-1.png,1,positive,True,True,LIDC-IDRI-0800-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0800-2.png,LIDC-IDRI-0800,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0800-2.png,1,positive,True,True,LIDC-IDRI-0800-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0802-0.png,LIDC-IDRI-0802,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0802-0.png,1,positive,True,True,LIDC-IDRI-0802-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0807-0.png,LIDC-IDRI-0807,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0807-0.png,1,positive,True,True,LIDC-IDRI-0807-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0807-1.png,LIDC-IDRI-0807,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0807-1.png,1,positive,True,True,LIDC-IDRI-0807-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0807-2.png,LIDC-IDRI-0807,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0807-2.png,1,positive,True,True,LIDC-IDRI-0807-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0807-3.png,LIDC-IDRI-0807,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0807-3.png,1,positive,True,True,LIDC-IDRI-0807-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0807-4.png,LIDC-IDRI-0807,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0807-4.png,1,positive,True,True,LIDC-IDRI-0807-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0807-5.png,LIDC-IDRI-0807,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0807-5.png,1,positive,True,True,LIDC-IDRI-0807-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0809-0.png,LIDC-IDRI-0809,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0809-0.png,1,positive,True,True,LIDC-IDRI-0809-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0811-0.png,LIDC-IDRI-0811,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0811-0.png,1,positive,True,True,LIDC-IDRI-0811-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0822-0.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0822-0.png,1,positive,True,True,LIDC-IDRI-0822-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0822-1.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0822-1.png,1,positive,True,True,LIDC-IDRI-0822-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0822-2.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0822-2.png,1,positive,True,True,LIDC-IDRI-0822-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0822-3.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0822-3.png,1,positive,True,True,LIDC-IDRI-0822-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0822-4.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0822-4.png,1,positive,True,True,LIDC-IDRI-0822-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0822-5.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0822-5.png,1,positive,True,True,LIDC-IDRI-0822-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0822-6.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0822-6.png,1,positive,True,True,LIDC-IDRI-0822-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0822-7.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0822-7.png,1,positive,True,True,LIDC-IDRI-0822-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0825-0.png,LIDC-IDRI-0825,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0825-0.png,1,positive,True,True,LIDC-IDRI-0825-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0833-0.png,LIDC-IDRI-0833,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0833-0.png,1,positive,True,True,LIDC-IDRI-0833-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0838-0.png,LIDC-IDRI-0838,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0838-0.png,1,positive,True,True,LIDC-IDRI-0838-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0838-1.png,LIDC-IDRI-0838,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0838-1.png,1,positive,True,True,LIDC-IDRI-0838-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0838-2.png,LIDC-IDRI-0838,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0838-2.png,1,positive,True,True,LIDC-IDRI-0838-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0838-3.png,LIDC-IDRI-0838,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0838-3.png,1,positive,True,True,LIDC-IDRI-0838-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0838-4.png,LIDC-IDRI-0838,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0838-4.png,1,positive,True,True,LIDC-IDRI-0838-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0842-0.png,LIDC-IDRI-0842,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0842-0.png,1,positive,True,True,LIDC-IDRI-0842-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0842-1.png,LIDC-IDRI-0842,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0842-1.png,1,positive,True,True,LIDC-IDRI-0842-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-0.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-0.png,1,positive,True,True,LIDC-IDRI-0855-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-1.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-1.png,1,positive,True,True,LIDC-IDRI-0855-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-10.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-10.png,1,positive,True,True,LIDC-IDRI-0855-10.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-11.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-11.png,1,positive,True,True,LIDC-IDRI-0855-11.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-12.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-12.png,1,positive,True,True,LIDC-IDRI-0855-12.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-13.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-13.png,1,positive,True,True,LIDC-IDRI-0855-13.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-14.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-14.png,1,positive,True,True,LIDC-IDRI-0855-14.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-15.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-15.png,1,positive,True,True,LIDC-IDRI-0855-15.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-2.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-2.png,1,positive,True,True,LIDC-IDRI-0855-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-3.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-3.png,1,positive,True,True,LIDC-IDRI-0855-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-4.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-4.png,1,positive,True,True,LIDC-IDRI-0855-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-5.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-5.png,1,positive,True,True,LIDC-IDRI-0855-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-6.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-6.png,1,positive,True,True,LIDC-IDRI-0855-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-7.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-7.png,1,positive,True,True,LIDC-IDRI-0855-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-8.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-8.png,1,positive,True,True,LIDC-IDRI-0855-8.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0855-9.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0855-9.png,1,positive,True,True,LIDC-IDRI-0855-9.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0864-0.png,LIDC-IDRI-0864,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0864-0.png,1,positive,True,True,LIDC-IDRI-0864-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0864-1.png,LIDC-IDRI-0864,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0864-1.png,1,positive,True,True,LIDC-IDRI-0864-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0864-2.png,LIDC-IDRI-0864,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0864-2.png,1,positive,True,True,LIDC-IDRI-0864-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0870-0.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0870-0.png,1,positive,True,True,LIDC-IDRI-0870-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0870-1.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0870-1.png,1,positive,True,True,LIDC-IDRI-0870-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0870-10.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0870-10.png,1,positive,True,True,LIDC-IDRI-0870-10.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0870-2.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0870-2.png,1,positive,True,True,LIDC-IDRI-0870-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0870-3.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0870-3.png,1,positive,True,True,LIDC-IDRI-0870-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0870-4.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0870-4.png,1,positive,True,True,LIDC-IDRI-0870-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0870-5.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0870-5.png,1,positive,True,True,LIDC-IDRI-0870-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0870-6.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0870-6.png,1,positive,True,True,LIDC-IDRI-0870-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0870-7.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0870-7.png,1,positive,True,True,LIDC-IDRI-0870-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0870-8.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0870-8.png,1,positive,True,True,LIDC-IDRI-0870-8.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0870-9.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0870-9.png,1,positive,True,True,LIDC-IDRI-0870-9.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0879-0.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0879-0.png,1,positive,True,True,LIDC-IDRI-0879-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0879-1.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0879-1.png,1,positive,True,True,LIDC-IDRI-0879-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0879-2.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0879-2.png,1,positive,True,True,LIDC-IDRI-0879-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0879-3.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0879-3.png,1,positive,True,True,LIDC-IDRI-0879-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0879-4.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0879-4.png,1,positive,True,True,LIDC-IDRI-0879-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0879-5.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0879-5.png,1,positive,True,True,LIDC-IDRI-0879-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0879-6.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0879-6.png,1,positive,True,True,LIDC-IDRI-0879-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0879-7.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0879-7.png,1,positive,True,True,LIDC-IDRI-0879-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0880-0.png,LIDC-IDRI-0880,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0880-0.png,1,positive,True,True,LIDC-IDRI-0880-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0880-1.png,LIDC-IDRI-0880,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0880-1.png,1,positive,True,True,LIDC-IDRI-0880-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0880-2.png,LIDC-IDRI-0880,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0880-2.png,1,positive,True,True,LIDC-IDRI-0880-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0880-3.png,LIDC-IDRI-0880,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0880-3.png,1,positive,True,True,LIDC-IDRI-0880-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0894-0.png,LIDC-IDRI-0894,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0894-0.png,1,positive,True,True,LIDC-IDRI-0894-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0894-1.png,LIDC-IDRI-0894,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0894-1.png,1,positive,True,True,LIDC-IDRI-0894-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0894-2.png,LIDC-IDRI-0894,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0894-2.png,1,positive,True,True,LIDC-IDRI-0894-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0894-3.png,LIDC-IDRI-0894,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0894-3.png,1,positive,True,True,LIDC-IDRI-0894-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0894-4.png,LIDC-IDRI-0894,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0894-4.png,1,positive,True,True,LIDC-IDRI-0894-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0909-0.png,LIDC-IDRI-0909,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0909-0.png,1,positive,True,True,LIDC-IDRI-0909-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0909-1.png,LIDC-IDRI-0909,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0909-1.png,1,positive,True,True,LIDC-IDRI-0909-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0916-0.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0916-0.png,1,positive,True,True,LIDC-IDRI-0916-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0916-1.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0916-1.png,1,positive,True,True,LIDC-IDRI-0916-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0916-2.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0916-2.png,1,positive,True,True,LIDC-IDRI-0916-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0916-3.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0916-3.png,1,positive,True,True,LIDC-IDRI-0916-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0916-4.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0916-4.png,1,positive,True,True,LIDC-IDRI-0916-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0916-5.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0916-5.png,1,positive,True,True,LIDC-IDRI-0916-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0916-6.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0916-6.png,1,positive,True,True,LIDC-IDRI-0916-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0916-7.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0916-7.png,1,positive,True,True,LIDC-IDRI-0916-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0916-8.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0916-8.png,1,positive,True,True,LIDC-IDRI-0916-8.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0919-0.png,LIDC-IDRI-0919,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0919-0.png,1,positive,True,True,LIDC-IDRI-0919-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0926-0.png,LIDC-IDRI-0926,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0926-0.png,1,positive,True,True,LIDC-IDRI-0926-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0929-0.png,LIDC-IDRI-0929,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0929-0.png,1,positive,True,True,LIDC-IDRI-0929-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0942-0.png,LIDC-IDRI-0942,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0942-0.png,1,positive,True,True,LIDC-IDRI-0942-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0942-1.png,LIDC-IDRI-0942,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0942-1.png,1,positive,True,True,LIDC-IDRI-0942-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0942-2.png,LIDC-IDRI-0942,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0942-2.png,1,positive,True,True,LIDC-IDRI-0942-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0942-3.png,LIDC-IDRI-0942,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0942-3.png,1,positive,True,True,LIDC-IDRI-0942-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0946-0.png,LIDC-IDRI-0946,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0946-0.png,1,positive,True,True,LIDC-IDRI-0946-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0956-0.png,LIDC-IDRI-0956,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0956-0.png,1,positive,True,True,LIDC-IDRI-0956-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0956-1.png,LIDC-IDRI-0956,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0956-1.png,1,positive,True,True,LIDC-IDRI-0956-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0956-2.png,LIDC-IDRI-0956,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0956-2.png,1,positive,True,True,LIDC-IDRI-0956-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0957-0.png,LIDC-IDRI-0957,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0957-0.png,1,positive,True,True,LIDC-IDRI-0957-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0957-1.png,LIDC-IDRI-0957,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0957-1.png,1,positive,True,True,LIDC-IDRI-0957-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0961-0.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0961-0.png,1,positive,True,True,LIDC-IDRI-0961-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0961-1.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0961-1.png,1,positive,True,True,LIDC-IDRI-0961-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0961-2.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0961-2.png,1,positive,True,True,LIDC-IDRI-0961-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0961-3.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0961-3.png,1,positive,True,True,LIDC-IDRI-0961-3.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0961-4.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0961-4.png,1,positive,True,True,LIDC-IDRI-0961-4.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0961-5.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0961-5.png,1,positive,True,True,LIDC-IDRI-0961-5.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0961-6.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0961-6.png,1,positive,True,True,LIDC-IDRI-0961-6.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0961-7.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0961-7.png,1,positive,True,True,LIDC-IDRI-0961-7.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0961-8.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0961-8.png,1,positive,True,True,LIDC-IDRI-0961-8.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0961-9.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0961-9.png,1,positive,True,True,LIDC-IDRI-0961-9.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0987-0.png,LIDC-IDRI-0987,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0987-0.png,1,positive,True,True,LIDC-IDRI-0987-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0987-1.png,LIDC-IDRI-0987,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0987-1.png,1,positive,True,True,LIDC-IDRI-0987-1.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0987-2.png,LIDC-IDRI-0987,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0987-2.png,1,positive,True,True,LIDC-IDRI-0987-2.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0989-0.png,LIDC-IDRI-0989,data/raw/Nodule-XAI/LIDC-IDRI/image/pos/LIDC-IDRI-0989-0.png,1,positive,True,True,LIDC-IDRI-0989-0.png,"(224, 224)",good,True,True,eligible,validation
+LIDC-IDRI-0010-0-oro.png,LIDC-IDRI-0010,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0010-0-oro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0010-0-rrr.png,LIDC-IDRI-0010,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0010-0-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0010-2-lro.png,LIDC-IDRI-0010,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0010-2-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0025-0-lll.png,LIDC-IDRI-0025,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0025-0-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0025-0-lrl.png,LIDC-IDRI-0025,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0025-0-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0025-0-ror.png,LIDC-IDRI-0025,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0025-0-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0040-0-olo.png,LIDC-IDRI-0040,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0040-0-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0040-2-orr.png,LIDC-IDRI-0040,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0040-2-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0040-2-rlr.png,LIDC-IDRI-0040,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0040-2-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0040-3-lll.png,LIDC-IDRI-0040,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0040-3-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0040-3-lor.png,LIDC-IDRI-0040,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0040-3-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0046-1-loo.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0046-1-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0046-1-rrl.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0046-1-rrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0046-2-oor.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0046-2-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0046-2-orl.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0046-2-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0046-3-llr.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0046-3-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0046-3-oll.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0046-3-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0046-3-orr.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0046-3-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0046-5-ror.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0046-5-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0046-6-lor.png,LIDC-IDRI-0046,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0046-6-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-0-ool.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-0-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-1-lll.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-1-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-1-roo.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-1-roo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-10-lrl.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-10-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-13-lor.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-13-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-13-oll.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-13-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-13-oro.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-13-oro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-13-rll.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-13-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-4-lro.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-4-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-4-olo.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-4-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-4-rlr.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-4-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-5-llo.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-5-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-5-ool.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-5-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-6-lrr.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-6-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-7-lrl.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-7-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-7-olo.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-7-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-7-oro.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-7-oro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-7-orr.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-7-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0049-9-lrl.png,LIDC-IDRI-0049,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0049-9-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0050-0-oro.png,LIDC-IDRI-0050,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0050-0-oro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0051-0-lll.png,LIDC-IDRI-0051,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0051-0-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0051-0-ool.png,LIDC-IDRI-0051,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0051-0-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0051-1-rol.png,LIDC-IDRI-0051,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0051-1-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0051-2-rol.png,LIDC-IDRI-0051,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0051-2-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0064-0-llo.png,LIDC-IDRI-0064,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0064-0-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0064-0-loo.png,LIDC-IDRI-0064,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0064-0-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0064-0-ool.png,LIDC-IDRI-0064,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0064-0-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0064-1-oll.png,LIDC-IDRI-0064,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0064-1-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0064-1-rlr.png,LIDC-IDRI-0064,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0064-1-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0065-0-lrl.png,LIDC-IDRI-0065,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0065-0-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0075-0-oll.png,LIDC-IDRI-0075,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0075-0-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0075-0-orr.png,LIDC-IDRI-0075,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0075-0-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0075-1-rro.png,LIDC-IDRI-0075,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0075-1-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0075-2-llr.png,LIDC-IDRI-0075,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0075-2-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0075-2-rro.png,LIDC-IDRI-0075,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0075-2-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0075-3-lrr.png,LIDC-IDRI-0075,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0075-3-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0075-3-rrr.png,LIDC-IDRI-0075,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0075-3-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0126-0-llr.png,LIDC-IDRI-0126,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0126-0-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0126-0-rlr.png,LIDC-IDRI-0126,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0126-0-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0126-0-ror.png,LIDC-IDRI-0126,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0126-0-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0126-1-rll.png,LIDC-IDRI-0126,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0126-1-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0126-1-rol.png,LIDC-IDRI-0126,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0126-1-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0137-0-olo.png,LIDC-IDRI-0137,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0137-0-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0137-0-ool.png,LIDC-IDRI-0137,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0137-0-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0137-0-rlr.png,LIDC-IDRI-0137,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0137-0-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0140-0-lro.png,LIDC-IDRI-0140,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0140-0-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0144-1-oor.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0144-1-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0144-2-lol.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0144-2-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0144-2-oll.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0144-2-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0144-2-oor.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0144-2-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0144-3-rll.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0144-3-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0144-3-rol.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0144-3-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0144-4-roo.png,LIDC-IDRI-0144,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0144-4-roo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0146-0-rlo.png,LIDC-IDRI-0146,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0146-0-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0146-0-ror.png,LIDC-IDRI-0146,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0146-0-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0157-0-oll.png,LIDC-IDRI-0157,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0157-0-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-1-olr.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-1-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-1-rll.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-1-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-10-lol.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-10-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-3-lor.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-3-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-3-lrl.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-3-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-3-oor.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-3-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-4-rlo.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-4-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-4-rlr.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-4-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-5-orr.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-5-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-7-rro.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-7-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-9-orl.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-9-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0164-9-rrl.png,LIDC-IDRI-0164,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0164-9-rrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0173-0-oll.png,LIDC-IDRI-0173,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0173-0-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0181-1-lrr.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0181-1-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0181-2-ool.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0181-2-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0181-3-lro.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0181-3-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0181-3-rlr.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0181-3-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0181-4-lor.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0181-4-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0181-6-oll.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0181-6-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0181-6-oor.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0181-6-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0181-6-rol.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0181-6-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0181-6-rro.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0181-6-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0181-7-oll.png,LIDC-IDRI-0181,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0181-7-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-0-lor.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-0-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-1-lll.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-1-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-1-llr.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-1-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-1-olr.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-1-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-2-lor.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-2-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-2-lrr.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-2-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-2-rrr.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-2-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-3-lor.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-3-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-4-llo.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-4-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-9-llo.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-9-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-9-lrr.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-9-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0188-9-rro.png,LIDC-IDRI-0188,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0188-9-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0199-0-lor.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0199-0-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0199-0-rlo.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0199-0-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0199-1-ool.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0199-1-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0199-1-rlo.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0199-1-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0199-2-ool.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0199-2-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0199-2-orl.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0199-2-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0199-2-orr.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0199-2-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0199-2-rll.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0199-2-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0199-3-llr.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0199-3-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0199-3-rll.png,LIDC-IDRI-0199,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0199-3-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0200-0-llo.png,LIDC-IDRI-0200,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0200-0-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0200-0-olo.png,LIDC-IDRI-0200,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0200-0-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0200-0-rrr.png,LIDC-IDRI-0200,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0200-0-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0200-1-llr.png,LIDC-IDRI-0200,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0200-1-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0200-1-rrl.png,LIDC-IDRI-0200,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0200-1-rrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0201-0-olo.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0201-0-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0201-0-orr.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0201-0-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0201-1-loo.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0201-1-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0201-1-ror.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0201-1-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0201-2-lor.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0201-2-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0201-3-lor.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0201-3-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0201-3-rro.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0201-3-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0201-4-lor.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0201-4-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0201-5-lro.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0201-5-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0201-6-oro.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0201-6-oro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0201-6-rlr.png,LIDC-IDRI-0201,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0201-6-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0206-1-lro.png,LIDC-IDRI-0206,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0206-1-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0206-1-rlr.png,LIDC-IDRI-0206,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0206-1-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0206-2-lor.png,LIDC-IDRI-0206,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0206-2-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0206-2-ool.png,LIDC-IDRI-0206,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0206-2-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0217-0-orr.png,LIDC-IDRI-0217,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0217-0-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0217-1-llo.png,LIDC-IDRI-0217,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0217-1-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0217-1-lrr.png,LIDC-IDRI-0217,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0217-1-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0217-2-lor.png,LIDC-IDRI-0217,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0217-2-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0217-2-oll.png,LIDC-IDRI-0217,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0217-2-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0235-1-lrr.png,LIDC-IDRI-0235,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0235-1-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0235-1-ror.png,LIDC-IDRI-0235,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0235-1-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0235-2-olr.png,LIDC-IDRI-0235,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0235-2-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0235-2-rol.png,LIDC-IDRI-0235,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0235-2-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0236-0-lrl.png,LIDC-IDRI-0236,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0236-0-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0236-0-olo.png,LIDC-IDRI-0236,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0236-0-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0236-0-ool.png,LIDC-IDRI-0236,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0236-0-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0236-0-rlo.png,LIDC-IDRI-0236,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0236-0-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0236-0-rlr.png,LIDC-IDRI-0236,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0236-0-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0240-1-llo.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0240-1-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0240-1-lrr.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0240-1-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0240-1-rol.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0240-1-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0240-2-llo.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0240-2-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0240-2-llr.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0240-2-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0240-2-loo.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0240-2-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0240-2-rll.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0240-2-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0240-3-lol.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0240-3-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0240-4-llo.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0240-4-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0240-4-ror.png,LIDC-IDRI-0240,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0240-4-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0250-0-lor.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0250-0-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0250-0-roo.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0250-0-roo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0250-0-rro.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0250-0-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0250-1-lll.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0250-1-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0250-1-lrr.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0250-1-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0250-1-oro.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0250-1-oro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0250-1-ror.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0250-1-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0250-2-lro.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0250-2-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0250-2-ool.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0250-2-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0250-2-roo.png,LIDC-IDRI-0250,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0250-2-roo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0252-0-lol.png,LIDC-IDRI-0252,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0252-0-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0252-0-rro.png,LIDC-IDRI-0252,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0252-0-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0267-0-rol.png,LIDC-IDRI-0267,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0267-0-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0273-1-lrr.png,LIDC-IDRI-0273,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0273-1-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0273-1-olo.png,LIDC-IDRI-0273,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0273-1-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0281-0-lrr.png,LIDC-IDRI-0281,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0281-0-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0281-0-oll.png,LIDC-IDRI-0281,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0281-0-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0283-0-lor.png,LIDC-IDRI-0283,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0283-0-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0287-0-ool.png,LIDC-IDRI-0287,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0287-0-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0287-0-orr.png,LIDC-IDRI-0287,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0287-0-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0288-0-rll.png,LIDC-IDRI-0288,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0288-0-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0288-0-rlr.png,LIDC-IDRI-0288,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0288-0-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0288-0-ror.png,LIDC-IDRI-0288,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0288-0-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0288-1-ool.png,LIDC-IDRI-0288,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0288-1-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0344-1-olo.png,LIDC-IDRI-0344,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0344-1-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0344-2-lll.png,LIDC-IDRI-0344,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0344-2-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0347-0-rrl.png,LIDC-IDRI-0347,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0347-0-rrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0347-1-oll.png,LIDC-IDRI-0347,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0347-1-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0347-1-olo.png,LIDC-IDRI-0347,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0347-1-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0347-3-orl.png,LIDC-IDRI-0347,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0347-3-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0347-3-rlr.png,LIDC-IDRI-0347,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0347-3-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0370-0-olr.png,LIDC-IDRI-0370,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0370-0-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0370-0-rlo.png,LIDC-IDRI-0370,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0370-0-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0385-1-olr.png,LIDC-IDRI-0385,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0385-1-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0400-0-ool.png,LIDC-IDRI-0400,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0400-0-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0400-0-oro.png,LIDC-IDRI-0400,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0400-0-oro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0400-2-orr.png,LIDC-IDRI-0400,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0400-2-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0400-3-rro.png,LIDC-IDRI-0400,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0400-3-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0407-1-lor.png,LIDC-IDRI-0407,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0407-1-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0407-1-lrr.png,LIDC-IDRI-0407,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0407-1-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0407-2-orl.png,LIDC-IDRI-0407,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0407-2-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0407-3-llo.png,LIDC-IDRI-0407,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0407-3-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0407-3-orl.png,LIDC-IDRI-0407,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0407-3-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0416-1-lol.png,LIDC-IDRI-0416,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0416-1-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0420-1-lor.png,LIDC-IDRI-0420,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0420-1-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0420-1-ror.png,LIDC-IDRI-0420,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0420-1-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0420-1-rro.png,LIDC-IDRI-0420,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0420-1-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0433-0-lrl.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0433-0-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0433-0-rrr.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0433-0-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0433-1-olo.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0433-1-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0433-2-rlr.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0433-2-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0433-3-llo.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0433-3-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0433-4-olo.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0433-4-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0433-4-olr.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0433-4-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0433-4-oro.png,LIDC-IDRI-0433,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0433-4-oro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0435-2-lol.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0435-2-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0435-2-lrl.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0435-2-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0435-2-lrr.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0435-2-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0435-3-rro.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0435-3-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0435-5-llr.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0435-5-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0435-6-rlo.png,LIDC-IDRI-0435,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0435-6-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0461-0-lll.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0461-0-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0461-0-ror.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0461-0-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0461-1-oor.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0461-1-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0461-2-rll.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0461-2-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0461-4-lll.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0461-4-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0461-4-rrr.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0461-4-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0461-5-ror.png,LIDC-IDRI-0461,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0461-5-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0469-0-llr.png,LIDC-IDRI-0469,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0469-0-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0469-1-rrr.png,LIDC-IDRI-0469,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0469-1-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0469-2-lor.png,LIDC-IDRI-0469,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0469-2-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0469-2-oor.png,LIDC-IDRI-0469,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0469-2-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0469-3-ool.png,LIDC-IDRI-0469,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0469-3-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0476-0-lrl.png,LIDC-IDRI-0476,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0476-0-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0476-3-lor.png,LIDC-IDRI-0476,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0476-3-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0476-3-rll.png,LIDC-IDRI-0476,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0476-3-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0476-3-roo.png,LIDC-IDRI-0476,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0476-3-roo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0476-5-olo.png,LIDC-IDRI-0476,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0476-5-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0477-0-olr.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0477-0-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0477-0-oor.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0477-0-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0477-0-rro.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0477-0-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0477-2-lor.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0477-2-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0477-2-lro.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0477-2-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0477-2-oll.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0477-2-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0477-3-rlo.png,LIDC-IDRI-0477,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0477-3-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0485-0-lrl.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0485-0-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0485-0-lrr.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0485-0-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0485-1-lol.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0485-1-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0485-1-rrl.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0485-1-rrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0485-3-llr.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0485-3-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0485-4-lrl.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0485-4-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0485-4-rrr.png,LIDC-IDRI-0485,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0485-4-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0486-0-lll.png,LIDC-IDRI-0486,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0486-0-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0486-0-rrr.png,LIDC-IDRI-0486,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0486-0-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0486-1-loo.png,LIDC-IDRI-0486,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0486-1-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0490-0-rrl.png,LIDC-IDRI-0490,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0490-0-rrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0526-1-loo.png,LIDC-IDRI-0526,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0526-1-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0526-1-ool.png,LIDC-IDRI-0526,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0526-1-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0526-1-rro.png,LIDC-IDRI-0526,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0526-1-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0526-3-rrr.png,LIDC-IDRI-0526,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0526-3-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0526-5-ror.png,LIDC-IDRI-0526,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0526-5-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0545-0-lor.png,LIDC-IDRI-0545,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0545-0-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0563-2-lrr.png,LIDC-IDRI-0563,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0563-2-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0563-2-orl.png,LIDC-IDRI-0563,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0563-2-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0578-0-oro.png,LIDC-IDRI-0578,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0578-0-oro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0578-0-rol.png,LIDC-IDRI-0578,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0578-0-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0582-0-oll.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0582-0-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0582-2-orr.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0582-2-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0582-5-olo.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0582-5-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0582-5-rll.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0582-5-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0582-6-lll.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0582-6-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0582-7-rol.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0582-7-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0582-8-lll.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0582-8-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0582-8-rrl.png,LIDC-IDRI-0582,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0582-8-rrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0607-1-lrr.png,LIDC-IDRI-0607,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0607-1-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0607-1-ror.png,LIDC-IDRI-0607,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0607-1-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0621-0-llo.png,LIDC-IDRI-0621,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0621-0-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0621-0-rol.png,LIDC-IDRI-0621,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0621-0-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0626-0-orl.png,LIDC-IDRI-0626,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0626-0-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0633-0-ool.png,LIDC-IDRI-0633,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0633-0-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0640-0-llr.png,LIDC-IDRI-0640,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0640-0-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0640-0-rlo.png,LIDC-IDRI-0640,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0640-0-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0652-0-lrr.png,LIDC-IDRI-0652,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0652-0-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0652-1-rlr.png,LIDC-IDRI-0652,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0652-1-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0659-0-rro.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0659-0-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0659-1-loo.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0659-1-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0659-2-lor.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0659-2-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0659-2-rlo.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0659-2-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0659-3-lol.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0659-3-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0659-4-loo.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0659-4-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0659-4-olo.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0659-4-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0659-4-rrl.png,LIDC-IDRI-0659,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0659-4-rrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0673-0-rlo.png,LIDC-IDRI-0673,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0673-0-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0673-1-llo.png,LIDC-IDRI-0673,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0673-1-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0673-1-lol.png,LIDC-IDRI-0673,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0673-1-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0673-4-olo.png,LIDC-IDRI-0673,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0673-4-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0705-0-lol.png,LIDC-IDRI-0705,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0705-0-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0705-0-ror.png,LIDC-IDRI-0705,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0705-0-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0705-2-lrr.png,LIDC-IDRI-0705,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0705-2-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0714-0-ool.png,LIDC-IDRI-0714,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0714-0-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0717-1-oll.png,LIDC-IDRI-0717,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0717-1-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0717-1-oor.png,LIDC-IDRI-0717,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0717-1-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0717-2-lrl.png,LIDC-IDRI-0717,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0717-2-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0717-2-lrr.png,LIDC-IDRI-0717,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0717-2-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0733-1-llo.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0733-1-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0733-1-lrl.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0733-1-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0733-2-llr.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0733-2-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0733-2-rol.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0733-2-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0733-4-oll.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0733-4-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0733-5-ror.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0733-5-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0733-6-rol.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0733-6-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0733-7-ror.png,LIDC-IDRI-0733,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0733-7-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-0-lll.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-0-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-0-loo.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-0-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-2-lll.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-2-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-2-loo.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-2-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-2-lrr.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-2-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-3-rlr.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-3-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-3-rol.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-3-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-3-roo.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-3-roo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-4-lll.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-4-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-4-llr.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-4-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-4-rro.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-4-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-5-lrr.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-5-lrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-5-olr.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-5-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0749-5-rol.png,LIDC-IDRI-0749,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0749-5-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0767-0-ool.png,LIDC-IDRI-0767,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0767-0-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0769-0-orl.png,LIDC-IDRI-0769,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0769-0-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0800-1-llr.png,LIDC-IDRI-0800,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0800-1-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0800-1-oll.png,LIDC-IDRI-0800,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0800-1-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0800-1-olr.png,LIDC-IDRI-0800,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0800-1-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0800-2-lll.png,LIDC-IDRI-0800,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0800-2-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0802-0-rol.png,LIDC-IDRI-0802,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0802-0-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0811-0-ool.png,LIDC-IDRI-0811,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0811-0-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0822-0-lol.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0822-0-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0822-2-lor.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0822-2-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0822-3-lol.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0822-3-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0822-3-rrl.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0822-3-rrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0822-4-orl.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0822-4-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0822-4-rro.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0822-4-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0822-5-lrl.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0822-5-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0822-6-lrl.png,LIDC-IDRI-0822,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0822-6-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0833-0-oor.png,LIDC-IDRI-0833,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0833-0-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0838-0-llo.png,LIDC-IDRI-0838,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0838-0-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0838-0-olo.png,LIDC-IDRI-0838,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0838-0-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0838-1-lor.png,LIDC-IDRI-0838,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0838-1-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0838-3-loo.png,LIDC-IDRI-0838,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0838-3-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0838-4-rlr.png,LIDC-IDRI-0838,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0838-4-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0842-0-lol.png,LIDC-IDRI-0842,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0842-0-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0842-0-oll.png,LIDC-IDRI-0842,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0842-0-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0842-1-oor.png,LIDC-IDRI-0842,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0842-1-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0842-1-ror.png,LIDC-IDRI-0842,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0842-1-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-10-loo.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-10-loo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-11-olr.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-11-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-12-lor.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-12-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-12-olr.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-12-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-14-oor.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-14-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-14-rro.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-14-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-15-lrl.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-15-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-15-ool.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-15-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-15-rol.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-15-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-2-lll.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-2-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-4-oro.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-4-oro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-4-rll.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-4-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-6-lor.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-6-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-6-rro.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-6-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-8-rro.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-8-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0855-9-orr.png,LIDC-IDRI-0855,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0855-9-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-1-lro.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-1-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-1-ror.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-1-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-1-rrr.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-1-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-10-orl.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-10-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-10-rrl.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-10-rrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-4-orl.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-4-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-4-roo.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-4-roo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-5-lol.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-5-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-5-roo.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-5-roo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-6-oll.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-6-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-7-rlr.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-7-rlr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-8-olo.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-8-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0870-8-rrl.png,LIDC-IDRI-0870,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0870-8-rrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0879-1-rlo.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0879-1-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0879-2-olo.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0879-2-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0879-4-oll.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0879-4-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0879-5-rlo.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0879-5-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0879-7-rro.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0879-7-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0879-7-rrr.png,LIDC-IDRI-0879,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0879-7-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0880-0-rlo.png,LIDC-IDRI-0880,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0880-0-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0880-0-roo.png,LIDC-IDRI-0880,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0880-0-roo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0880-0-rro.png,LIDC-IDRI-0880,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0880-0-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0880-3-lll.png,LIDC-IDRI-0880,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0880-3-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0880-3-llr.png,LIDC-IDRI-0880,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0880-3-llr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0880-3-lol.png,LIDC-IDRI-0880,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0880-3-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0909-0-lol.png,LIDC-IDRI-0909,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0909-0-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0909-1-olr.png,LIDC-IDRI-0909,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0909-1-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0909-1-orl.png,LIDC-IDRI-0909,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0909-1-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0909-1-rlo.png,LIDC-IDRI-0909,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0909-1-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0909-1-rrr.png,LIDC-IDRI-0909,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0909-1-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0916-0-lro.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0916-0-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0916-0-orr.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0916-0-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0916-1-lro.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0916-1-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0916-3-olr.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0916-3-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0916-3-orl.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0916-3-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0916-4-roo.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0916-4-roo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0916-5-lrl.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0916-5-lrl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0916-5-olr.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0916-5-olr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0916-6-ror.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0916-6-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0916-7-rlo.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0916-7-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0916-8-rol.png,LIDC-IDRI-0916,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0916-8-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0919-0-lor.png,LIDC-IDRI-0919,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0919-0-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0926-0-lro.png,LIDC-IDRI-0926,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0926-0-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0929-0-rrr.png,LIDC-IDRI-0929,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0929-0-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0942-0-ror.png,LIDC-IDRI-0942,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0942-0-ror.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0942-2-llo.png,LIDC-IDRI-0942,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0942-2-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0942-2-rol.png,LIDC-IDRI-0942,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0942-2-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0942-3-lor.png,LIDC-IDRI-0942,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0942-3-lor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0942-3-olo.png,LIDC-IDRI-0942,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0942-3-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0942-3-ool.png,LIDC-IDRI-0942,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0942-3-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0956-0-rlo.png,LIDC-IDRI-0956,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0956-0-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0956-0-rrr.png,LIDC-IDRI-0956,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0956-0-rrr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0956-2-lro.png,LIDC-IDRI-0956,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0956-2-lro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0956-2-rol.png,LIDC-IDRI-0956,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0956-2-rol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-1-olo.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-1-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-2-olo.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-2-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-2-ool.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-2-ool.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-2-rlo.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-2-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-2-rro.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-2-rro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-4-lll.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-4-lll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-4-roo.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-4-roo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-5-llo.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-5-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-6-oll.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-6-oll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-8-lol.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-8-lol.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-8-orr.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-8-orr.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-9-llo.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-9-llo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-9-olo.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-9-olo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-9-oro.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-9-oro.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0961-9-rlo.png,LIDC-IDRI-0961,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0961-9-rlo.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0987-0-rll.png,LIDC-IDRI-0987,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0987-0-rll.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0987-2-oor.png,LIDC-IDRI-0987,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0987-2-oor.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
+LIDC-IDRI-0987-2-orl.png,LIDC-IDRI-0987,data/raw/Nodule-XAI/LIDC-IDRI/image/neg/LIDC-IDRI-0987-2-orl.png,0,negative,False,False,,,,True,False,negative_no_nodule_mask,validation
