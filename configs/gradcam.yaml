@@ -1,0 +1,92 @@
+experiment:
+  name: gradcam
+  method: gradcam
+  status: validation_complete_target_layer_frozen
+
+classifier:
+  architecture: resnet18
+  num_classes: 2
+  class_mapping:
+    negative: 0
+    positive: 1
+  checkpoint_path: outputs/checkpoints/best_model_checkpoint.pt
+  checkpoint_sha256: ebdab4ef18e27316bb8b893c7374532ed209273fc81eb37b2bbe6e8c00a78528
+  model_eval_mode: true
+
+preprocessing:
+  source: src/data/dataset.py
+  pipeline: grayscale_to_3_channels; resize_224; to_tensor; imagenet_normalization
+  input_resolution:
+  - 224
+  - 224
+
+target_layer:
+  status: frozen
+  value: model.layer4
+  selection_basis: validation_only_architectural
+  validation_manifest: data_manifests/val_manifest.csv
+  validation_images_compared: 5
+  candidates_tested:
+  - model.layer4
+  - model.layer4.1
+  - model.layer4.1.conv2
+  justification: |
+    model.layer4 is the final residual stage before global average pooling.
+    Its output is [B, 512, 7, 7] for the verified 224x224 input.
+    model.layer4.1 produces the same final stage output in this ResNet18
+    and therefore does not provide an independent advantage.
+    model.layer4.1.conv2 is an intermediate pre-BN, pre-residual-add,
+    pre-final-ReLU tensor.
+    Validation comparison on the five selected validation examples did not
+    establish a localization-quality winner, so the selection is based on
+    architectural appropriateness and documentation clarity, not a claim
+    that layer4 performed better.
+
+target_class_policy:
+  status: pending_joint_agreement_with_integrated_gradients
+  final_policy: null
+  validation_study_target_class: 1
+  validation_study_note: provisional_not_final_frozen_policy
+
+gradcam:
+  target_score: pre_softmax_logit
+  apply_relu: true
+  normalization:
+    method: min_max
+    epsilon: 1.0e-8
+    apply_to: native_resolution_cam_before_resize
+  upsampling:
+    method: bilinear
+    align_corners: false
+    resize_source: normalized_cam
+  resolutions:
+    native_feature_map:
+    - 7
+    - 7
+    resized_output_when_requested:
+    - 224
+    - 224
+
+outputs:
+  raw_cam: native_resolution_relu_cam
+  normalized_cam: native_resolution_min_max_cam
+  resized_cam: normalized_cam_resized_to_input_resolution
+
+reproducibility:
+  validation_comparison_script: scripts/compare_gradcam_layers_validation.py
+  validation_findings: research_notes/gradcam_findings.md
+  core_module: src/explainers/gradcam.py
+  resize_flag: resize_to_input
+
+pending_before_final_test_evaluation:
+- shared_target_class_policy_with_integrated_gradients
+- shared_threshold_policy
+- shared_localization_metric_implementation
+- shared_expert_mask_alignment_procedure
+- final_410_case_test_evaluation
+
+notes:
+- Candidate target-layer comparison used validation images only.
+- Final target layer is frozen in this config.
+- Target-class policy remains unfrozen pending joint Grad-CAM / IG agreement.
+- 410-case test-set localization evaluation has not been performed.
