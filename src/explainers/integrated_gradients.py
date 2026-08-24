@@ -10,15 +10,15 @@ class IntegratedGradientsExplainer(BaseExplainer):
     """
     Integrated Gradients explainer for the frozen ResNet18 classifier.
 
-    This initial implementation keeps the baseline and number of
-    integration steps configurable so they can later be tested on
-    validation images before the final configuration is frozen.
+    The number of integration steps and baseline remain configurable
+    so that the same implementation can be used with the frozen
+    experimental settings.
     """
 
     def __init__(
         self,
         model: torch.nn.Module,
-        steps: int = 50,
+        steps: int = 100,
     ):
         super().__init__(model)
         self.steps = steps
@@ -28,22 +28,24 @@ class IntegratedGradientsExplainer(BaseExplainer):
         input_tensor: torch.Tensor,
         target_class: int,
         baseline: torch.Tensor | None = None,
+        baseline_name: str = "zero",
     ) -> Dict[str, Any]:
 
         start_time = time.perf_counter()
 
-        # Default baseline is an all-zero tensor.
-        # We will later compare baseline choices on validation data.
+        # Use a zero tensor only when no baseline is provided.
         if baseline is None:
             baseline = torch.zeros_like(input_tensor)
+            baseline_name = "normalized_zero"
 
-        # Create points between baseline and real image.
-        alphas = torch.linspace(
-            0.0,
-            1.0,
-            steps=self.steps,
+        # Right Riemann approximation:
+        # evaluate gradients at 1/m, 2/m, ..., m/m.
+        alphas = torch.arange(
+            1,
+            self.steps + 1,
             device=input_tensor.device,
-        )
+            dtype=input_tensor.dtype,
+        ) / self.steps
 
         gradients = []
 
@@ -83,14 +85,18 @@ class IntegratedGradientsExplainer(BaseExplainer):
         ) * average_gradient
 
         # Combine the three repeated grayscale channels
-        # into a single 2D attribution map.
+        # into one 2D attribution map.
         raw_map = attribution.sum(
             dim=1
         ).squeeze(0)
 
-        # Absolute magnitude for the initial visualization map.
-        standardized_map = raw_map.abs()
+        # Keep only attribution supporting the target class.
+        standardized_map = torch.clamp(
+            raw_map,
+            min=0,
+        )
 
+        # Normalize to [0, 1].
         max_value = standardized_map.max()
 
         if max_value > 0:
@@ -108,7 +114,9 @@ class IntegratedGradientsExplainer(BaseExplainer):
                 "method": "integrated_gradients",
                 "steps": self.steps,
                 "target_class": target_class,
-                "baseline": "zero",
+                "baseline": baseline_name,
+                "sign_rule": "positive_only",
+                "channel_aggregation": "sum",
             },
             "runtime_seconds": runtime,
         }

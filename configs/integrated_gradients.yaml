@@ -1,0 +1,50 @@
+method: integrated_gradients
+
+model:
+  architecture: resnet18
+  checkpoint: outputs/checkpoints/best_model_checkpoint.pt
+  checkpoint_sha256: ebdab4ef18e27316bb8b893c7374532ed209273fc81eb37b2bbe6e8c00a78528
+
+integrated_gradients:
+  steps: 100
+
+  numerical_integration:
+    method: right_riemann
+    description: >
+      Gradients are evaluated at 1/m, 2/m, ..., m/m
+      for m integration steps.
+
+  baseline:
+    type: black_image
+    description: >
+      A true black image transformed using the same
+      ImageNet normalization as the classifier input.
+
+  target_class:
+    localization: 1
+    description: >
+      For positive nodule localization experiments,
+      explain class 1, representing nodule present.
+
+  channel_aggregation:
+    method: sum
+    description: >
+      Sum attribution across the three repeated
+      grayscale channels to obtain one 2D map.
+
+  sign_rule:
+    method: positive_only
+    description: >
+      Keep only positive attribution values that
+      support the target class.
+
+  normalization:
+    method: divide_by_max
+    range: [0, 1]
+
+evaluation:
+  localization_threshold: null
+  note: >
+    Thresholding will be frozen later as part of the
+    shared Grad-CAM and Integrated Gradients evaluation
+    protocol.
