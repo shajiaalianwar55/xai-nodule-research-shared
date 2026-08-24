@@ -21,3 +21,7 @@ outputs/checkpoints/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Generated XAI development outputs
+outputs/explanations/
+outputs/figures/ig_baseline_comparison/
