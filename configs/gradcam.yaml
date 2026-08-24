@@ -43,10 +43,15 @@ target_layer:
     that layer4 performed better.
 
 target_class_policy:
-  status: pending_joint_agreement_with_integrated_gradients
-  final_policy: null
-  validation_study_target_class: 1
-  validation_study_note: provisional_not_final_frozen_policy
+  status: frozen
+  final_policy: 1
+  class_name: nodule_present
+  selection_basis: shared_positive_localization_protocol
+  note: >
+   Both Grad-CAM and Integrated Gradients explain class 1
+   for positive localization experiments so that both
+   methods explain the same model output.
+
 
 gradcam:
   target_score: pre_softmax_logit
@@ -79,7 +84,6 @@ reproducibility:
   resize_flag: resize_to_input
 
 pending_before_final_test_evaluation:
-- shared_target_class_policy_with_integrated_gradients
 - shared_threshold_policy
 - shared_localization_metric_implementation
 - shared_expert_mask_alignment_procedure

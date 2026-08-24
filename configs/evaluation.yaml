@@ -1,0 +1,68 @@
+experiment:
+  name: shared_xai_evaluation
+
+model:
+  architecture: resnet18
+  checkpoint: outputs/checkpoints/best_model_checkpoint.pt
+  checkpoint_sha256: ebdab4ef18e27316bb8b893c7374532ed209273fc81eb37b2bbe6e8c00a78528
+
+dataset:
+  test_manifest: data_manifests/test_manifest.csv
+
+localization:
+  eligibility:
+    label: 1
+    localization_eligible: true
+
+  expected_sample_count: 410
+
+  target_class: 1
+
+  output_resolution:
+    height: 224
+    width: 224
+
+  metrics:
+    - pointing_game
+    - iou
+    - dice
+
+  threshold:
+    method: top_fraction
+    value: 0.025
+    percent_pixels: 2.5
+    status: frozen
+    selection_basis: validation_only_shared_rule
+    note: >
+      For both Grad-CAM and Integrated Gradients, retain the
+      top 2.5 percent of attribution pixels as the binary
+      localization mask. The same rule is applied to both
+      methods and was selected jointly using validation data.
+
+faithfulness:
+  subset: null
+  note: >
+    Shared subset and evaluation protocol will be frozen
+    before final testing.
+
+robustness:
+  subset: null
+  note: >
+    Shared subset, perturbations, and random seeds will be
+    frozen before final testing.
+
+runtime:
+  hardware: Tesla T4
+  platform: Kaggle
+
+  note: >
+    Grad-CAM and Integrated Gradients will be timed on the
+    same hardware using the same sample subset and timing
+    protocol.
+
+reporting:
+  paired_comparison: true
+  save_per_image_results: true
+  report_mean: true
+  report_median: true
+  report_standard_deviation: true
