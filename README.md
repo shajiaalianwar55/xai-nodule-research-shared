@@ -93,7 +93,7 @@ These experiments were conducted on validation data following the corrected righ
 
 ![Four aligned panels showing the original CT slice, reference nodule mask, Integrated Gradients overlay, and Grad-CAM overlay](docs/figures/attribution_comparison.png)
 
-*Illustrative validation case: *Illustrative validation case: LIDC-IDRI-0010-0.png. All panels correspond to the same preprocessed image on a 224 × 224 grid. The reference mask is shown in green; both methods explain class 1 and use individually normalized attribution maps with a common display scale. Overlay opacity is proportional to the square root of normalized attribution for both methods to improve visibility. These overlays illustrate spatial agreement and differences, rather than establishing overall localization accuracy.**
+*Illustrative validation case: LIDC-IDRI-0010-0.png. All four panels show the same preprocessed image at 224 × 224 resolution. The reference mask is shown in green, and both methods explain class 1 using individually normalized attribution maps. Overlay opacity is proportional to the square root of normalized attribution. This example illustrates spatial differences between the methods.*
 
 **Figure data attribution:** Nodule-XAI, from [Saliency-Bench (Zhang et al., KDD 2025)](https://arxiv.org/abs/2310.08537), derived from [LIDC-IDRI (Armato et al., 2015, The Cancer Imaging Archive)](https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX), published under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Image preprocessing, mask overlay, and attribution visualizations were produced in this research project. See the [Saliency-Bench dataset release](https://huggingface.co/datasets/jimmyzhangyf/saliency-bench) for the release and applicable source-dataset terms.
 
