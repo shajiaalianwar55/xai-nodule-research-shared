@@ -20,7 +20,7 @@ The current research question is: how do two attribution methods compare in thei
 | Faithfulness | Validation pilot completed; final protocol frozen | [Random-control summary](../outputs/metrics/validation_faithfulness_random_summary.csv) |
 | Robustness | Validation pilot completed; final protocol frozen | [Robustness summary](../outputs/metrics/validation_robustness_summary.csv) |
 | Runtime | Protocol frozen; final benchmark pending | [Shared configuration](../configs/evaluation.yaml) |
-| Final combined XAI evaluation | Pending | Runner patch prepared separately; application, integration smoke test, and full Kaggle run are not confirmed |
+| Final combined XAI evaluation | Runner implemented; validation smoke test passed; full test run pending | [Combined runner](../scripts/run_final_evaluation.py); local terminal output reported a successful one-image validation run |
 | Final qualitative comparisons and uncertainty analysis | Pending | To be based on the frozen test evaluation |
 
 The shared [evaluation configuration](../configs/evaluation.yaml) is the authoritative source for the current joint experimental policy. Earlier single-method notes contain provisional statements about thresholding and target class; those have since been superseded by the shared configuration.
@@ -365,11 +365,11 @@ Important limitations:
 - Validation metrics and underlying per-image CSVs.
 - Unit tests for the shared evaluation metrics.
 
-The raw dataset and model checkpoint should be obtained through the approved shared storage, rather than committed to Git. See the [repository handoff guide](../README.md).
+The raw dataset and model checkpoint should be obtained through the approved shared storage, rather than committed to Git. See the [repository handoff guide](gradcam_teammate_workflow.md).
 
 ### Planned final evaluation
 
-1. Apply and smoke-test the proposed combined evaluation runner on validation data. Its reporting functions and configuration compatibility were checked, but a real-model integration run has not been confirmed.
+1. Completed: apply and smoke-test the combined evaluation runner on validation data. The reported local run used CPU, one warm-up per method, and validation image `LIDC-IDRI-0010-0.png`. It ended with `[PASS] validation_smoke complete`. This checks integration only; the held-out test run remains pending.
 2. Prepare the frozen dataset, processed masks, checkpoint and source on Kaggle; verify hashes, manifests and environment.
 3. Execute the full held-out protocol without changing settings in response to test outcomes.
 4. Preserve per-image and per-repeat outputs and run metadata; summarize paired method comparisons.
