@@ -40,10 +40,47 @@ localization:
       methods and was selected jointly using validation data.
 
 faithfulness:
-  subset: null
+  subset:
+    manifest: data_manifests/faithfulness_subset.csv
+    sample_count: 132
+    selection_rule: one_correctly_predicted_positive_image_per_test_patient
+    target_class: 1
+    status: frozen
+
+  deletion:
+    status: frozen
+
+    fractions:
+      - 0.01
+      - 0.025
+      - 0.05
+      - 0.10
+      - 0.20
+
+    replacement:
+      method: normalized_zero
+      description: >
+        Selected pixels are replaced with zero values in the
+        normalized model-input space.
+
+    metric:
+      - target_class_probability
+      - confidence_drop
+      - deletion_curve
+
+    random_control:
+      enabled: true
+      repeats: 10
+      seed: 42
+      description: >
+        For each deletion fraction, the same number of randomly
+        selected pixels is removed as a sanity-control baseline.
+
   note: >
-    Shared subset and evaluation protocol will be frozen
-    before final testing.
+    Grad-CAM and Integrated Gradients use the same 132 images,
+    target class, deletion fractions, replacement rule, and
+    random-control protocol. The protocol was selected using
+    validation data only.
 
 robustness:
   subset: null

@@ -1,0 +1,7 @@
+replacement,method,mean_monotonic_fraction
+black_image,gradcam,0.85
+black_image,integrated_gradients,0.76
+blurred_image,gradcam,0.66
+blurred_image,integrated_gradients,0.56
+normalized_zero,gradcam,0.76
+normalized_zero,integrated_gradients,0.8099999999999999
