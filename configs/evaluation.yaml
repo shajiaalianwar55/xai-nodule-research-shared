@@ -1,0 +1,158 @@
+experiment:
+  name: shared_xai_evaluation
+
+model:
+  architecture: resnet18
+  checkpoint: outputs/checkpoints/best_model_checkpoint.pt
+  checkpoint_sha256: ebdab4ef18e27316bb8b893c7374532ed209273fc81eb37b2bbe6e8c00a78528
+
+dataset:
+  test_manifest: data_manifests/test_manifest.csv
+
+localization:
+  eligibility:
+    label: 1
+    localization_eligible: true
+
+  expected_sample_count: 410
+
+  target_class: 1
+
+  output_resolution:
+    height: 224
+    width: 224
+
+  metrics:
+    - pointing_game
+    - iou
+    - dice
+
+  threshold:
+    method: top_fraction
+    value: 0.025
+    percent_pixels: 2.5
+    status: frozen
+    selection_basis: validation_only_shared_rule
+    note: >
+      For both Grad-CAM and Integrated Gradients, retain the
+      top 2.5 percent of attribution pixels as the binary
+      localization mask. The same rule is applied to both
+      methods and was selected jointly using validation data.
+
+faithfulness:
+  subset:
+    manifest: data_manifests/faithfulness_subset.csv
+    sample_count: 132
+    selection_rule: one_correctly_predicted_positive_image_per_test_patient
+    target_class: 1
+    status: frozen
+
+  deletion:
+    status: frozen
+
+    fractions:
+      - 0.01
+      - 0.025
+      - 0.05
+      - 0.10
+      - 0.20
+
+    replacement:
+      method: normalized_zero
+      description: >
+        Selected pixels are replaced with zero values in the
+        normalized model-input space.
+
+    metric:
+      - target_class_probability
+      - confidence_drop
+      - deletion_curve
+
+    random_control:
+      enabled: true
+      repeats: 10
+      seed: 42
+      description: >
+        For each deletion fraction, the same number of randomly
+        selected pixels is removed as a sanity-control baseline.
+
+  note: >
+    Grad-CAM and Integrated Gradients use the same 132 images,
+    target class, deletion fractions, replacement rule, and
+    random-control protocol. The protocol was selected using
+    validation data only.
+
+robustness:
+  status: frozen
+
+  subset:
+    manifest: data_manifests/faithfulness_subset.csv
+    sample_count: 132
+    target_class: 1
+
+  perturbations:
+    gaussian_noise_std: 0.01
+    brightness_offsets:
+      - -0.05
+      - 0.05
+    intensity_space: unnormalized_0_to_1
+    clipping_range: [0.0, 1.0]
+
+  metrics:
+    - pearson_correlation
+    - top_fraction_iou
+    - absolute_probability_change
+    - prediction_unchanged_rate
+
+  top_fraction: 0.025
+  seed: 42
+  noise_repeats: 1
+  selection_basis: validation_only
+
+  note: >
+    The same images and perturbations are used for both methods.
+    Results are reported for all image pairs and separately for
+    pairs whose predicted class remains unchanged.
+    Degenerate attribution maps are flagged and excluded from
+    similarity metric aggregation.
+    The protocol was validated on 20 validation patients
+    before being frozen.
+
+runtime:
+  status: frozen
+  hardware: Tesla T4
+  platform: Kaggle
+
+  subset:
+    manifest: data_manifests/faithfulness_subset.csv
+    sample_count: 132
+    target_class: 1
+
+  timing:
+    batch_size: 1
+    warmup_runs_per_method: 5
+    warmup_split: val
+    repetitions_per_image: 3
+    cuda_synchronization: true
+    include_model_loading: false
+    include_image_loading: false
+    include_explanation_computation: true
+    include_map_transfer_to_cpu: true
+    include_file_saving: false
+
+  metrics:
+    - mean_runtime_seconds
+    - median_runtime_seconds
+    - standard_deviation_seconds
+
+  note: >
+    Both methods use identical hardware, images, model weights,
+    and timing boundaries. CUDA synchronization is performed
+    before and after each measured explanation.
+
+reporting:
+  paired_comparison: true
+  save_per_image_results: true
+  report_mean: true
+  report_median: true
+  report_standard_deviation: true
