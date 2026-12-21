@@ -8,6 +8,23 @@ The objective is to investigate whether attribution methods agree with reference
 
 For a detailed account of the research methodology, evidence, implementation decisions, and limitations, see [Research documentation](docs/research_status.md).
 
+## Research contributors
+
+### Shajia Ali Anwar | Integrated Gradients
+
+- Dataset auditing, patient-level splitting, and ResNet18 classifier development.
+- Implementation of Integrated Gradients in PyTorch.
+- Baseline selection, completeness testing, integration-step convergence, and attribution sign-rule experiments.
+- Development of shared XAI evaluation protocols.
+
+### Aaima Rizwan | Grad-CAM
+
+- Implementation of the Grad-CAM explanation pipeline.
+- Validation and selection of convolutional target layers.
+- Heatmap generation, visualization, and qualitative analysis.
+
+**Joint responsibilities:** Shared evaluation methodology, comparative experiments, and interpretation of findings.
+
 ## Dataset and classifier
 
 | Split | Patients | Images |
@@ -37,6 +54,50 @@ See the [data audit](docs/data_audit.md), [training history](outputs/metrics/tra
 | Grad-CAM | Final residual stage (`model.layer4`); ReLU; normalized 7 × 7 feature-map attribution resized to 224 × 224 |
 
 Both methods explain class 1 (nodule present). See the [IG configuration](configs/integrated_gradients.yaml) and [Grad-CAM configuration](configs/gradcam.yaml).
+
+## Key Integrated Gradients experiments
+
+### Baseline sensitivity
+
+An experiment on ten positive validation images from ten distinct patients compared two reference baselines while holding the classifier, target class, and 100 integration steps fixed.
+
+| Metric | True-black baseline | Normalized-zero baseline |
+|---|---:|---:|
+| Pointing Game accuracy | **0.90 (9/10)** | 0.10 (1/10) |
+| Mean attribution mass within reference mask | **0.2554** | 0.0601 |
+| Median attribution mass within reference mask | **0.2012** | 0.0472 |
+
+The baseline change altered the localization of the explanation considerably, without changing the classifier or its prediction on the original image. True black was selected as the frozen IG baseline because of its stronger observed localization, while retaining low completeness error.
+
+The separate completeness comparison at 100 steps gave mean relative errors of 0.0142 for true black, 0.0070 for normalized zero, and 0.0682 for the blurred baseline. This made clear that numerical completeness and reference-mask agreement measure different properties.
+
+### Numerical completeness and integration convergence
+
+Completeness checks whether the sum of raw signed attributions approximates the difference between the target score for the original input and the reference baseline.
+
+In a separate numerical-convergence experiment on ten validation images:
+
+| Integration steps | Mean relative completeness error | Median relative completeness error |
+|---:|---:|---:|
+| 20 | 0.1588 | 0.0674 |
+| 50 | 0.0205 | 0.0204 |
+| **100** | **0.0109** | **0.0061** |
+
+Increasing the number of integration steps from 20 to 100 reduced mean relative completeness error by approximately **93.1%**, supporting the choice of 100 steps for the frozen implementation.
+
+These experiments were conducted on validation data following the corrected right-Riemann implementation. The baseline-localization sample was small, and these findings are not held-out performance estimates.
+
+[Detailed IG method notes](research_notes/ig_method_notes.md) | [Baseline localization experiment](tests/test_ig_baseline_localization.py) | [Integration-step experiment](tests/test_ig_step_convergence_multi.py) | [Completeness test](tests/test_ig_completeness.py)
+
+## Representative attribution visualization
+
+![Four aligned panels showing the original CT slice, reference nodule mask, Integrated Gradients overlay, and Grad-CAM overlay](docs/figures/attribution_comparison.png)
+
+*Illustrative validation case: *Illustrative validation case: LIDC-IDRI-0010-0.png. All panels correspond to the same preprocessed image on a 224 × 224 grid. The reference mask is shown in green; both methods explain class 1 and use individually normalized attribution maps with a common display scale. Overlay opacity is proportional to the square root of normalized attribution for both methods to improve visibility. These overlays illustrate spatial agreement and differences, rather than establishing overall localization accuracy.**
+
+**Figure data attribution:** Nodule-XAI, from [Saliency-Bench (Zhang et al., KDD 2025)](https://arxiv.org/abs/2310.08537), derived from [LIDC-IDRI (Armato et al., 2015, The Cancer Imaging Archive)](https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX), published under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Image preprocessing, mask overlay, and attribution visualizations were produced in this research project. See the [Saliency-Bench dataset release](https://huggingface.co/datasets/jimmyzhangyf/saliency-bench) for the release and applicable source-dataset terms.
+
+[Reproduce the figure](scripts/create_attribution_comparison.py) using the frozen checkpoint and locally restored validation data.
 
 ## Validation findings
 
@@ -80,10 +141,10 @@ All settings are recorded in [the shared configuration](configs/evaluation.yaml)
 
 ## Reproducing the project
 
-The current shared evaluation work is on `feature/evaluation`.
+The shared evaluation implementation and documentation are available on `main`.
 
 ```powershell
-git clone --branch feature/evaluation https://github.com/shajiaalianwar55/xai-nodule-research-shared.git
+git clone https://github.com/shajiaalianwar55/xai-nodule-research-shared.git
 cd xai-nodule-research-shared
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
